@@ -17,6 +17,8 @@ I’m a software engineer with 3+ years of experience across enterprise data eng
 
 A mobile-first document workspace where users upload a DOCX or searchable PDF, describe edits in natural language, review a structured AI-generated plan, approve changes, preview revisions and export the result.
 
+**Live demo:** [docupilot-exf2.onrender.com](https://docupilot-exf2.onrender.com) · [Source code](https://github.com/anilreddysbs/DocuPilot)
+
 - React + TypeScript PWA backed by a FastAPI application.
 - Gemini produces structured edit plans; Pydantic validation and deterministic Python operations control document changes.
 - DOCX editing, searchable-PDF operations, format conversion, revision history, preview, restore and export.
@@ -25,7 +27,7 @@ A mobile-first document workspace where users upload a DOCX or searchable PDF, d
 
 **Stack:** Python, FastAPI, React, TypeScript, Gemini, Pydantic, python-docx, PyMuPDF, LibreOffice, Docker.
 
-**Status:** MVP implementation and deployment configuration are in the repository; Docker verification and live deployment are still pending.
+**Status:** Deployed on Render. Open the [live DocuPilot app](https://docupilot-exf2.onrender.com) to try it.
 
 ### [LLM Gateway — Unified API for Multiple LLM Providers](https://github.com/anilreddysbs/LLM_Gateway)
 
