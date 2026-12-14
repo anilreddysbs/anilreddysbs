@@ -1,80 +1,87 @@
 # Sabbella Bhagya Sai Anil Reddy
 
-**Backend Engineer | Python · FastAPI · Django · AI Backend Systems**
+**Software Engineer | Python · GenAI · RAG · FastAPI**
 
-Backend engineer with 3+ years of experience in Python, Django, Flask and SQL, now focused on AI backend systems. I build backend services, LLM infrastructure and retrieval-augmented generation applications, and I use AI-assisted development workflows while owning architecture, design decisions and validation.
+I’m a software engineer with 3+ years of experience across enterprise data engineering, production support and internal automation at Accenture. Alongside my professional work, I build Python applications and AI systems — including document automation, retrieval-augmented generation (RAG), LLM integrations and API tooling. I focus on practical engineering, clear system boundaries and validating real behaviour.
 
-- 💼 **Experience:** Accenture — Analyst, Backend Developer (Internal Tooling); previously Associate Software Engineer, Data Engineer (Banking Project)
-- 🧠 **Focus:** LLM integrations, RAG pipelines, hybrid retrieval, MCP and backend engineering
-- 🛠️ **Internal tooling:** Built a Flask SQL Validator and packaged it as a reusable AI skill shared with colleagues
+- 💼 **Experience:** Accenture Analyst — Internal Tooling & Automation (Mar 2025–Present); earlier Associate Software Engineer on a banking data-engineering project
+- 🧠 **Focus:** AI engineering, GenAI applications, RAG, document workflows, FastAPI and MCP
+- 🛠️ **Internal tooling:** Built a Flask SQL Validator that reduced manual SQL review/query-verification effort by 30–40%
 - 📍 **Location:** Hyderabad, India
-- 🌐 **Live portfolio:** [anilreddysbs.vercel.app](https://anilreddysbs.vercel.app) · [Source](index.html) · [Deployment guide](DEPLOY.md)
+- 🌐 **Portfolio:** [anilreddysbs.vercel.app](https://anilreddysbs.vercel.app)
 - 💬 **LinkedIn:** [anil-reddy-sabbella9](https://www.linkedin.com/in/anil-reddy-sabbella9/)
 
-## Featured engineering projects
+## Featured projects
+
+### [DocuPilot — AI-Assisted Document Editing](https://github.com/anilreddysbs/DocuPilot)
+
+A mobile-first document workspace where users upload a DOCX or searchable PDF, describe edits in natural language, review a structured AI-generated plan, approve changes, preview revisions and export the result.
+
+- React + TypeScript PWA backed by a FastAPI application.
+- Gemini produces structured edit plans; Pydantic validation and deterministic Python operations control document changes.
+- DOCX editing, searchable-PDF operations, format conversion, revision history, preview, restore and export.
+- Modular reader, planner, editor, formatter, QA and exporter agents/services.
+- Browser-side IndexedDB persistence, automated backend/frontend tests and GitHub Actions CI.
+
+**Stack:** Python, FastAPI, React, TypeScript, Gemini, Pydantic, python-docx, PyMuPDF, LibreOffice, Docker.
+
+**Status:** MVP implementation and deployment configuration are in the repository; Docker verification and live deployment are still pending.
 
 ### [LLM Gateway — Unified API for Multiple LLM Providers](https://github.com/anilreddysbs/LLM_Gateway)
 
-An OpenAI-compatible FastAPI gateway routing requests across Gemini and OpenAI-compatible providers through model aliases, with SSE streaming.
+An OpenAI-compatible FastAPI gateway routing requests across Gemini and OpenAI-compatible providers through model aliases, with Server-Sent Events streaming.
 
-- Sliding-window rate limiting using an atomic Redis Lua script.
-- Exact-match caching with lock-based cache-stampede protection and per-key monthly budgets.
-- Exponential backoff with jitter, a Redis-backed three-state circuit breaker and provider fallback before the first streamed chunk.
-- Token/cost tracking with Python Decimal arithmetic, asynchronous batched PostgreSQL usage logging, admin analytics and Prometheus metrics.
-- Custom load-test results: cache hits below 5 ms p50 and 100% request success during a simulated primary-provider outage.
+- Redis-backed rate limiting, exact-match caching and lock-based cache-stampede protection.
+- Per-key monthly budgets, retry/backoff, circuit breaking and provider fallback before the first streamed chunk.
+- Token/cost tracking, PostgreSQL usage logging, admin analytics and Prometheus metrics.
+- Custom load-test results documented in the repository.
 
 **Stack:** Python, FastAPI, Redis, PostgreSQL, Docker, Prometheus.
 
 ### [DocuTrace — Multi-PDF RAG Assistant](https://github.com/anilreddysbs/DocuTrace-)
 
-An end-to-end RAG application that answers questions over multiple PDFs while preserving document and page references for retrieved evidence.
+A RAG application that answers questions over multiple PDFs while keeping retrieved evidence traceable to its source document and page.
 
-- Page-level extraction, recursive chunking, 384-dimensional MiniLM embeddings and persistent ChromaDB storage.
-- Hybrid retrieval combines dense search and BM25 using reciprocal rank fusion.
-- Evidence is surfaced with document/page references.
-- Retrieval evaluation reports Precision@K, Recall@K and MRR on sample DataOps documents, with automated tests.
+- Page-aware extraction, recursive chunking and 384-dimensional MiniLM embeddings.
+- Hybrid retrieval combining dense search and BM25 with reciprocal rank fusion.
+- Persistent ChromaDB storage, evidence references and retrieval evaluation using Precision@K, Recall@K and MRR.
 
 **Stack:** Python, Streamlit, PyMuPDF, Sentence Transformers, ChromaDB, Gemini.
 
-### Local MCP Server — Job Scheduler for VS Code (Hackathon)
+### [Stonebranch MCP Server — VS Code Scheduling Workflow](https://github.com/anilreddysbs)
 
-Built a local Model Context Protocol server that lets VS Code and its AI assistant trigger and manage scheduled jobs through tool calls.
+Built the original local Model Context Protocol server prototype connecting Stonebranch scheduling workflows with VS Code. Also contributed to the VSIX integration; the VSIX packaging was a collaborative effort.
 
 ## Professional experience
 
-**Accenture — Analyst, Backend Developer (Internal Tooling)**  
+**Accenture — Analyst | Internal Tooling & Automation**  
 *March 2025 – Present · Hyderabad, India*
 
-- Built an internal Flask-based SQL Validator to automate rule-based validation of database change requests and reduce manual SQL review.
-- Converted the validator into a reusable AI skill and shared it with colleagues for use in project workflows.
-- Use VS Code with AI coding assistants for development, debugging and query work.
+- Built an internal Flask-based SQL Validator to automate rule-based SQL checks and reduce manual review/query-verification effort by 30–40%.
+- Developed the original MCP server prototype for connecting Stonebranch scheduling workflows to VS Code and contributed to the VSIX integration.
+- Work with project teams on internal tooling, production support and data/query investigation.
 
-**Accenture — Associate Software Engineer, Data Engineer (Banking Project)**  
+**Accenture — Associate Software Engineer | Data Engineering (Banking Project)**  
 *July 2023 – February 2025 · Hyderabad, India*
 
-- Maintained Hadoop and Hive ETL pipelines supporting daily large-scale data processing in a banking environment.
-- Monitored and resolved 20+ production issues daily through SQL-based validation and debugging.
-- Promoted to Analyst within two years.
+- Worked across banking data workflows using Hadoop and Hive.
+- Supported production operations, investigated data issues and performed SQL/Hive-based validation.
+- Progressed from Associate Software Engineer to Analyst in March 2025.
 
-## Technical skills
+## Technical areas
 
-| Area | Skills |
+| Area | Technologies and concepts |
 | --- | --- |
-| **AI / LLM** | LLM API integration (Gemini, OpenAI-compatible), Prompt Engineering, RAG ingestion/chunking/embeddings/hybrid retrieval/generation, MCP, Agent Skills, Precision@K, Recall@K, MRR |
-| **Backend** | Python, FastAPI, Django, Django REST Framework, Flask, REST API design, JWT/OAuth2, SSE streaming, asyncio |
-| **Data & Storage** | PostgreSQL, MySQL, SQLite, SQLAlchemy, Alembic, Redis, ChromaDB, SQL, Hadoop/Hive ETL |
-| **Infrastructure & Tools** | Docker, Docker Compose, AWS (EC2, S3), Prometheus, pytest, Git, Linux, Postman |
-| **AI-assisted development** | VS Code, Claude, Codex, OpenCode, Antigravity |
+| **AI / GenAI** | Gemini API, prompt design, RAG ingestion, chunking, embeddings, hybrid retrieval, MCP |
+| **Python / APIs** | Python, FastAPI, Flask, Django, Django REST Framework, REST APIs |
+| **Data** | SQL, Hive, Hadoop, PostgreSQL, MySQL, SQLite |
+| **Project tooling** | Git, Docker, pytest, Vitest, Linux basics, Postman |
+| **Frontend** | React, TypeScript, HTML, CSS |
 
 ## Education & certification
 
 - **B.Tech, Computer Science and Engineering** — Lakireddy Bali Reddy College of Engineering · CGPA: 8.93 / 10
 - **Claude Certified Associate — Foundations**, Anthropic · Issued November 2026 · Valid until November 2027
-
-## Achievements
-
-- Promoted to Analyst within two years at Accenture.
-- Solved 100+ coding problems on HackerRank and LeetCode.
 
 ## Connect
 
@@ -82,7 +89,3 @@ Built a local Model Context Protocol server that lets VS Code and its AI assista
 - **Email:** [anilreddysbs@gmail.com](mailto:anilreddysbs@gmail.com)
 - **LinkedIn:** [linkedin.com/in/anil-reddy-sabbella9](https://www.linkedin.com/in/anil-reddy-sabbella9/)
 - **GitHub:** [github.com/anilreddysbs](https://github.com/anilreddysbs)
-
----
-
-*This profile and the portfolio are aligned to my latest resume. Project implementation details and measured results are described at the linked repositories.*
